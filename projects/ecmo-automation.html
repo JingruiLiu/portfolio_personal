@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Closed-Loop ECMO Automation — Your Name</title>
+  <meta name="description" content="An embedded closed-loop control system for ECMO: real-time monitoring of circuit pressure, flow, and oxygenation with hardware safety interlocks." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- NOTE: this page is one folder deep, so paths start with ../ -->
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <!-- ====================== NAVIGATION ============================= -->
+  <header class="nav">
+    <div class="shell nav__inner">
+      <a href="../index.html" class="brand">Your<b>Name</b></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#focus">Focus</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#about">About</a>
+        <a href="../assets/cv.pdf" class="nav__cta">CV ↓</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <!-- ====================== PROJECT HEADER ======================== -->
+  <section class="shell proj-head">
+    <a href="../index.html#work" class="proj-back">← Back to work</a>
+
+    <!-- EDIT: project category tags -->
+    <p class="eyebrow" style="margin-top:1.5rem;">Embedded · Closed-loop Control · Safety-critical</p>
+
+    <!-- EDIT: project title -->
+    <h1>Closed-Loop ECMO Automation</h1>
+
+    <!-- EDIT: one-sentence summary -->
+    <p class="hero__lede">
+      An embedded control system that monitors ECMO circuit pressure, flow,
+      and oxygenation in real time and adjusts pump and sweep-gas setpoints
+      automatically — with hardware interlocks that keep a clinician in control.
+    </p>
+  </section>
+
+  <!-- ====================== HERO MEDIA ============================
+       This is where a video or photo goes. Three ways to fill it:
+
+       (A) YouTube/Vimeo — paste an embed iframe (recommended for video):
+           <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                   title="Demo" allowfullscreen></iframe>
+
+       (B) A local video file you put in ../assets/ :
+           <video src="../assets/ecmo-demo.mp4" controls poster="../assets/ecmo-poster.jpg"></video>
+
+       (C) A photo of the device / setup:
+           <img src="../assets/ecmo-rig.jpg" alt="The ECMO control rig on the bench" />
+
+       Delete the placeholder <div> below once you add your media.
+  ================================================================ -->
+  <section class="shell">
+    <div class="media-frame">
+      <div class="media-frame__placeholder">
+        [ DEMO MEDIA ]<br />
+        Replace this box with a video embed or a photo of the system.<br />
+        A 30–60s clip of the rig running is the single most convincing thing here.
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BODY ================================== -->
+  <section class="shell" style="padding-bottom: clamp(4rem,9vw,7rem);">
+    <div class="proj-body">
+
+      <!-- LEFT: the write-up. Edit every paragraph. -->
+      <article class="prose">
+
+        <h2>The problem</h2>
+        <p>
+          ECMO (extracorporeal membrane oxygenation) takes over the work of a
+          patient's heart and lungs by routing blood through an external
+          circuit. Keeping that circuit in a safe operating window —
+          pressures, flow rate, gas exchange — is demanding, continuous work
+          that today depends heavily on a perfusionist or nurse making manual
+          adjustments around the clock.
+          <!-- EDIT: state the specific gap you set out to close. -->
+        </p>
+
+        <h2>What I built</h2>
+        <p>
+          I designed an embedded system that closes the loop. It samples
+          circuit sensors continuously, runs a controller that decides how to
+          adjust the pump and sweep gas, and drives those actuators — while a
+          separate hardware safety layer can override the controller and alert
+          a clinician the instant a reading leaves a safe band.
+        </p>
+
+        <div class="callout">
+          <p>
+            <strong>My role:</strong>
+            <!-- EDIT: be specific and honest about your part vs. the team's. -->
+            I owned the embedded firmware, sensor integration, control logic,
+            and the hardware safety layer. [Name what collaborators handled —
+            e.g. clinical guidance, animal-model validation.]
+          </p>
+        </div>
+
+        <h2>System architecture</h2>
+        <p>
+          The signal chain runs from circuit sensors, through conditioning and
+          the microcontroller's control loop, out to the pump and gas-blender
+          actuators, with a host interface for logging and clinician oversight.
+        </p>
+
+        <!-- EDIT: replace this placeholder with a real architecture diagram.
+             Save an image to ../assets/ and swap in:
+             <img src="../assets/ecmo-architecture.png" alt="System block diagram" /> -->
+        <div class="diagram">
+          [ SYSTEM DIAGRAM ]<br />
+          Sensors → Analog Front-End → MCU (control loop) → Actuators<br />
+          ↘ Safety Interlock ↘ Host UI / Logging
+        </div>
+
+        <h2>Technical approach</h2>
+        <h3>Sensing</h3>
+        <p>
+          <!-- EDIT -->
+          [Which signals you measure — line pressures, flow, oxygen saturation
+          — and how you condition and sample them.]
+        </p>
+        <h3>Control</h3>
+        <p>
+          <!-- EDIT -->
+          [The control strategy — e.g. PID or model-based — what it actuates,
+          your sampling/loop rate, and how you tuned and tested it.]
+        </p>
+        <h3>Safety</h3>
+        <p>
+          <!-- EDIT -->
+          [The independent safety layer: thresholds, interlocks, alarms, and
+          how a clinician stays in the loop and can take over.]
+        </p>
+
+        <h2>Results</h2>
+        <ul>
+          <!-- EDIT: use real, measured outcomes. Avoid invented numbers. -->
+          <li>[e.g. Held target flow within ±X% across a benchtop test run.]</li>
+          <li>[e.g. Reduced manual interventions by X over a Y-hour trial.]</li>
+          <li>[e.g. Validated on a mock circuit / animal model — describe scope.]</li>
+        </ul>
+
+        <h2>What I'd do next</h2>
+        <p>
+          <!-- EDIT -->
+          [Honest next steps — broader validation, a cleaner controller, a path
+          toward regulatory testing. This shows engineering maturity.]
+        </p>
+
+      </article>
+
+      <!-- RIGHT: at-a-glance panel. Edit each value. -->
+      <aside>
+        <div class="glance">
+          <div class="glance__row">
+            <div class="glance__k">Role</div>
+            <div class="glance__v">Embedded firmware, control, safety</div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Timeline</div>
+            <div class="glance__v">2024 – present</div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Stack</div>
+            <div class="glance__v">
+              <span class="tag">C / C++</span>
+              <span class="tag">STM32</span>
+              <span class="tag">RTOS</span>
+              <span class="tag">PID Control</span>
+              <span class="tag">Python (host)</span>
+            </div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Context</div>
+            <div class="glance__v">PhD research project</div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Links</div>
+            <div class="glance__v">
+              <!-- EDIT or remove. Use a private-repo note if code isn't public. -->
+              <a href="#">GitHub ↗</a> · <a href="#">Paper ↗</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <footer class="footer shell">
+    <p>© <span id="year">2026</span> Your Name</p>
+    <p><a href="../index.html">Back to home →</a></p>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>

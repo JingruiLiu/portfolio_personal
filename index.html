@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ====================================================================
+       EDIT: page title (shows in the browser tab and Google results)
+       ==================================================================== -->
+  <title>Your Name — Biomedical Embedded Systems</title>
+  <meta name="description" content="PhD candidate in biomedical engineering building embedded systems for extracorporeal life support. Closed-loop ECMO automation and wearable ECMO." />
+
+  <!-- Social preview (shows when the link is shared). EDIT the URLs/text. -->
+  <meta property="og:title" content="Your Name — Biomedical Embedded Systems" />
+  <meta property="og:description" content="Embedded systems for extracorporeal life support: closed-loop ECMO automation and wearable ECMO." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts (loaded from Google when the site is online) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================== NAVIGATION ============================= -->
+  <header class="nav">
+    <div class="shell nav__inner">
+      <!-- EDIT: your name / monogram -->
+      <a href="index.html" class="brand">Your<b>Name</b></a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#work">Work</a>
+        <a href="#focus">Focus</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+        <!-- EDIT: drop your CV file at assets/cv.pdf, then this button works -->
+        <a href="assets/cv.pdf" class="nav__cta">CV ↓</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <!-- ====================== HERO ================================== -->
+  <section class="hero">
+    <!-- The signature waveform sits behind the text. It's decorative. -->
+    <div class="trace" aria-hidden="true">
+      <svg id="traceSvg" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid slice">
+        <path id="tracePath" d="M0 100 L1200 100" />
+      </svg>
+      <div class="trace__scan"></div>
+    </div>
+
+    <div class="shell hero__inner">
+      <!-- EDIT: short positioning line -->
+      <p class="eyebrow">Biomedical Embedded Systems · PhD Candidate</p>
+
+      <!-- EDIT: your one-sentence thesis. Keep it concrete. -->
+      <h1>I build <span class="accent">embedded systems</span> that keep extracorporeal life support running.</h1>
+
+      <!-- EDIT: a short paragraph that says what you do and who you are. -->
+      <p class="hero__lede">
+        Second-year PhD candidate in biomedical engineering, working at the
+        intersection of real-time firmware, control theory, and clinical
+        hardware. I design closed-loop automation and wearable systems for
+        ECMO — and I'm looking to bring that work into industry, on teams
+        building at the frontier of medical technology.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--primary">View selected work →</a>
+        <!-- EDIT: drop your CV at assets/cv.pdf -->
+        <a href="assets/cv.pdf" class="btn btn--ghost">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== STATUS READOUT ======================== -->
+  <!-- An instrument-style strip of quick facts. EDIT each value. -->
+  <section class="readout">
+    <div class="shell">
+      <div class="readout__grid">
+        <div class="readout__cell">
+          <div class="readout__k">Field</div>
+          <div class="readout__v">Biomedical Engineering</div>
+        </div>
+        <div class="readout__cell">
+          <div class="readout__k">Focus</div>
+          <div class="readout__v">Embedded · Control · Biosensing</div>
+        </div>
+        <div class="readout__cell">
+          <div class="readout__k">Based in</div>
+          <div class="readout__v">Your City, USA</div>
+        </div>
+        <div class="readout__cell">
+          <div class="readout__k">Status</div>
+          <div class="readout__v"><span class="dot"></span>Open to industry roles</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== SELECTED WORK ========================= -->
+  <section class="section" id="work">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Two systems for extracorporeal life support.</h2>
+        <p>
+          Each project below is hardware that can't be demoed in a browser —
+          so each page leads with video, system diagrams, and the specific
+          parts I owned.
+        </p>
+      </div>
+
+      <div class="work">
+
+        <!-- PROJECT 1 -->
+        <a href="projects/ecmo-automation.html" class="card">
+          <span class="card__index">PROJECT 01</span>
+          <h3 class="card__title">Closed-Loop ECMO Automation</h3>
+          <p class="card__desc">
+            <!-- EDIT: one-sentence problem→solution -->
+            ECMO management still leans on constant manual adjustment by
+            perfusionists. I built an embedded control system that monitors
+            circuit pressures, flow, and oxygenation and adjusts pump and
+            sweep-gas setpoints in real time, with hardware safety interlocks.
+          </p>
+          <div class="card__meta">
+            <span class="tag">Embedded</span>
+            <span class="tag">Closed-loop Control</span>
+            <span class="tag">Real-time Firmware</span>
+            <span class="tag">Safety-critical</span>
+          </div>
+          <span class="card__link">View project →</span>
+        </a>
+
+        <!-- PROJECT 2 -->
+        <a href="projects/wearable-ecmo.html" class="card">
+          <span class="card__index">PROJECT 02</span>
+          <h3 class="card__title">Wearable ECMO</h3>
+          <p class="card__desc">
+            <!-- EDIT: one-sentence problem→solution -->
+            Conventional ECMO confines patients to an ICU bed. I worked on the
+            embedded and sensing stack for a miniaturized, body-worn system —
+            low-power firmware, an integrated analog front-end, and wireless
+            telemetry for continuous remote monitoring.
+          </p>
+          <div class="card__meta">
+            <span class="tag">Wearable</span>
+            <span class="tag">Low-power</span>
+            <span class="tag">Analog Front-End</span>
+            <span class="tag">Wireless Telemetry</span>
+          </div>
+          <span class="card__link">View project →</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== FOCUS / CAPABILITIES ================== -->
+  <section class="section" id="focus">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">What I Do</p>
+        <h2>The engineering I bring to a team.</h2>
+      </div>
+
+      <!-- EDIT: rename / rewrite these six to match your real strengths -->
+      <div class="caps">
+        <div class="cap">
+          <div class="cap__n">01</div>
+          <div class="cap__t">Closed-loop Control</div>
+          <p class="cap__d">Designing and tuning controllers for physiological systems where stability and safety are non-negotiable.</p>
+        </div>
+        <div class="cap">
+          <div class="cap__n">02</div>
+          <div class="cap__t">Real-time Firmware</div>
+          <p class="cap__d">Bare-metal and RTOS firmware in C/C++ on ARM Cortex-M, with deterministic timing and fault handling.</p>
+        </div>
+        <div class="cap">
+          <div class="cap__n">03</div>
+          <div class="cap__t">Analog Front-End</div>
+          <p class="cap__d">Sensor interfacing and signal conditioning for low-amplitude biosignals — from electrode to clean ADC reading.</p>
+        </div>
+        <div class="cap">
+          <div class="cap__n">04</div>
+          <div class="cap__t">Signal Processing</div>
+          <p class="cap__d">Filtering, feature extraction, and artifact rejection on noisy physiological data, on-device and offline.</p>
+        </div>
+        <div class="cap">
+          <div class="cap__n">05</div>
+          <div class="cap__t">Wireless Telemetry</div>
+          <p class="cap__d">BLE and low-power links for continuous monitoring, plus the host-side tooling to log and visualize it.</p>
+        </div>
+        <div class="cap">
+          <div class="cap__n">06</div>
+          <div class="cap__t">Safety-critical Design</div>
+          <p class="cap__d">Hardware interlocks, failure-mode analysis, and a verification mindset suited to medical devices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== PUBLICATIONS ========================== -->
+  <section class="section" id="publications">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">Publications &amp; Talks</p>
+        <h2>Selected output.</h2>
+        <p>List anything real here — papers, conference posters, preprints. It's fine to mark items as in review.</p>
+      </div>
+
+      <!-- EDIT: replace these with your real entries. Delete extras. -->
+      <div class="pub-list">
+        <div class="pub">
+          <div class="pub__year">2026</div>
+          <div>
+            <h3 class="pub__title">Title of your first-author paper or abstract goes here</h3>
+            <p class="pub__venue">Your Name, Co-authors. <em>Conference / Journal Name</em>.</p>
+            <span class="badge badge--review">Under review</span>
+          </div>
+        </div>
+        <div class="pub">
+          <div class="pub__year">2025</div>
+          <div>
+            <h3 class="pub__title">Title of a published paper, poster, or talk</h3>
+            <p class="pub__venue">Your Name, Co-authors. <em>Venue, City</em>.</p>
+            <span class="badge badge--published">Published</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== ABOUT ================================= -->
+  <section class="section" id="about">
+    <div class="shell">
+      <div class="sec-head">
+        <p class="eyebrow">About</p>
+        <h2>Cross-disciplinary by training, embedded by craft.</h2>
+      </div>
+
+      <div class="about">
+        <!-- EDIT: 2–3 short paragraphs in your own voice -->
+        <div class="about__body">
+          <p>
+            I'm a second-year PhD candidate in biomedical engineering. My work
+            sits where clinical need meets hardware: I take a problem a
+            clinician describes and turn it into a system of sensors, firmware,
+            and control loops that can be trusted at the bedside.
+          </p>
+          <p>
+            Most of my projects are deliberately cross-disciplinary — they pull
+            together electronics, signal processing, control theory, and
+            physiology. In team settings I usually own the embedded and sensing
+            stack while collaborating with clinicians and wet-lab researchers on
+            validation.
+          </p>
+          <p>
+            I'm drawn to fast-moving teams shipping real medical hardware, and
+            I'm now looking for industry roles where I can keep building at that
+            frontier.
+          </p>
+        </div>
+
+        <!-- EDIT: quick facts -->
+        <aside class="about__aside">
+          <div class="about__row">
+            <div class="about__k">Program</div>
+            <div class="about__v">PhD, Biomedical Engineering (2nd year)</div>
+          </div>
+          <div class="about__row">
+            <div class="about__k">Institution</div>
+            <div class="about__v">Your University</div>
+          </div>
+          <div class="about__row">
+            <div class="about__k">Toolbox</div>
+            <div class="about__v">C/C++, Embedded Linux, STM32, Python, MATLAB, KiCad, PCB design, BLE</div>
+          </div>
+          <div class="about__row">
+            <div class="about__k">Seeking</div>
+            <div class="about__v">Industry R&amp;D — medical devices &amp; embedded systems</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== CONTACT =============================== -->
+  <section class="section contact" id="contact">
+    <div class="shell">
+      <p class="eyebrow" style="justify-content:center;">Get in touch</p>
+      <h2>Let's talk hardware.</h2>
+      <p>The fastest way to reach me is email. I'm happy to share more detail, demos, or code on request.</p>
+      <div class="contact__links">
+        <!-- EDIT every link below -->
+        <a href="mailto:you@example.com">you@example.com</a>
+        <a href="https://github.com/yourhandle" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://linkedin.com/in/yourhandle" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://scholar.google.com/citations?user=yourid" target="_blank" rel="noopener">Scholar ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== FOOTER ================================ -->
+  <footer class="footer shell">
+    <p>© <span id="year">2026</span> Your Name</p>
+    <p>Built with HTML, CSS &amp; a little JavaScript</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

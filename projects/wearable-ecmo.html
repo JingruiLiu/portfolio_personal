@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wearable ECMO — Your Name</title>
+  <meta name="description" content="The embedded and sensing stack for a miniaturized, body-worn ECMO system: low-power firmware, an integrated analog front-end, and wireless telemetry." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <!-- ====================== NAVIGATION ============================= -->
+  <header class="nav">
+    <div class="shell nav__inner">
+      <a href="../index.html" class="brand">Your<b>Name</b></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#focus">Focus</a>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#about">About</a>
+        <a href="../assets/cv.pdf" class="nav__cta">CV ↓</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <!-- ====================== PROJECT HEADER ======================== -->
+  <section class="shell proj-head">
+    <a href="../index.html#work" class="proj-back">← Back to work</a>
+
+    <p class="eyebrow" style="margin-top:1.5rem;">Wearable · Low-power · Biosensing</p>
+
+    <h1>Wearable ECMO</h1>
+
+    <p class="hero__lede">
+      Conventional ECMO ties a patient to an ICU bed. I worked on the embedded
+      and sensing stack for a miniaturized, body-worn system — low-power
+      firmware, an integrated analog front-end, and wireless telemetry for
+      continuous, mobile monitoring.
+    </p>
+  </section>
+
+  <!-- ====================== HERO MEDIA ============================ -->
+  <section class="shell">
+    <div class="media-frame">
+      <div class="media-frame__placeholder">
+        [ DEMO MEDIA ]<br />
+        Replace with a clip of the wearable prototype, or a clean product photo.<br />
+        For a wearable, a shot showing the form factor on/near the body sells the idea.
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BODY ================================== -->
+  <section class="shell" style="padding-bottom: clamp(4rem,9vw,7rem);">
+    <div class="proj-body">
+
+      <article class="prose">
+
+        <h2>The problem</h2>
+        <p>
+          ECMO is life-saving but immobilizing: the equipment is large,
+          mains-powered, and bed-bound, which limits recovery and rules out
+          care outside the ICU. Shrinking it into something a patient can wear
+          means rethinking power, size, and how the system reports its state
+          when no clinician is standing beside it.
+          <!-- EDIT: sharpen the specific need you targeted. -->
+        </p>
+
+        <h2>What I built</h2>
+        <p>
+          I contributed the embedded and sensing layer of the wearable: the
+          low-power firmware that runs the device on a tight energy budget, an
+          analog front-end that pulls clean readings from small, body-worn
+          sensors, and a wireless link that streams status to a monitoring host
+          so caregivers can watch remotely.
+        </p>
+
+        <div class="callout">
+          <p>
+            <strong>My role:</strong>
+            <!-- EDIT: your part vs. the team's. -->
+            I led the firmware, the analog front-end, and the telemetry stack.
+            [Name what teammates owned — mechanical design, oxygenator, clinical
+            input.]
+          </p>
+        </div>
+
+        <h2>System architecture</h2>
+        <p>
+          Body-worn sensors feed an integrated front-end and a low-power
+          microcontroller, which manages the device and pushes telemetry over a
+          wireless link to a phone or bedside host for logging and alerts.
+        </p>
+
+        <!-- EDIT: swap for a real diagram image in ../assets/ -->
+        <div class="diagram">
+          [ SYSTEM DIAGRAM ]<br />
+          Sensors → Analog Front-End → Low-power MCU → BLE Telemetry<br />
+          ↘ Power Management ↘ Host App / Alerts
+        </div>
+
+        <h2>Technical approach</h2>
+        <h3>Low-power firmware</h3>
+        <p>
+          <!-- EDIT -->
+          [Your power strategy — sleep states, duty cycling, measured battery
+          life, the MCU and how you budgeted energy.]
+        </p>
+        <h3>Analog front-end</h3>
+        <p>
+          <!-- EDIT -->
+          [The sensors, the conditioning you designed, and how you kept the
+          signal clean against motion and noise in a worn device.]
+        </p>
+        <h3>Wireless telemetry</h3>
+        <p>
+          <!-- EDIT -->
+          [The link — e.g. BLE — what you stream, how you handle dropouts, and
+          the host-side app or dashboard you built to show it.]
+        </p>
+
+        <h2>Results</h2>
+        <ul>
+          <!-- EDIT: real outcomes only. -->
+          <li>[e.g. Achieved X hours of runtime on a Y mAh battery.]</li>
+          <li>[e.g. Streamed N channels at M Hz over BLE with stable signal quality.]</li>
+          <li>[e.g. Bench-validated against a reference monitor — describe scope.]</li>
+        </ul>
+
+        <h2>What I'd do next</h2>
+        <p>
+          <!-- EDIT -->
+          [Next steps — further miniaturization, longer runtime, on-body
+          validation, robustness testing.]
+        </p>
+
+      </article>
+
+      <aside>
+        <div class="glance">
+          <div class="glance__row">
+            <div class="glance__k">Role</div>
+            <div class="glance__v">Firmware, AFE, telemetry</div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Timeline</div>
+            <div class="glance__v">2025 – present</div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Stack</div>
+            <div class="glance__v">
+              <span class="tag">C / C++</span>
+              <span class="tag">Low-power MCU</span>
+              <span class="tag">BLE</span>
+              <span class="tag">Analog Front-End</span>
+              <span class="tag">PCB Design</span>
+            </div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Context</div>
+            <div class="glance__v">PhD research project</div>
+          </div>
+          <div class="glance__row">
+            <div class="glance__k">Links</div>
+            <div class="glance__v">
+              <a href="#">GitHub ↗</a> · <a href="#">Paper ↗</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <footer class="footer shell">
+    <p>© <span id="year">2026</span> Your Name</p>
+    <p><a href="../index.html">Back to home →</a></p>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>
